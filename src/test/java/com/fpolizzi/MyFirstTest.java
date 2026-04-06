@@ -11,4 +11,9 @@ class MyFirstTest {
     void myFirstTestMethod() {
 
     }
+
+    @Test
+    void mySecondTestMethod() {
+
+    }
 }
