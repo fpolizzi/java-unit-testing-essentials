@@ -36,4 +36,18 @@ class CalculatorTest {
         // Then
         assertEquals(0, result);
     }
+
+    @Test
+    void canAddNumbersFromAGivenArray() {
+
+        // Given
+        Calculator underTest = new Calculator();
+        var numbers = new int[] {1, 2, 3};
+
+        // When
+        int result = underTest.add(numbers);
+
+        // Then
+        assertEquals(6, result);
+    }
 }
