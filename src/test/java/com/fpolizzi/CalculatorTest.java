@@ -23,4 +23,17 @@ class CalculatorTest {
         // Then
         assertEquals(30, result);
     }
+
+    @Test
+    void canHandleWhenInputIsZero() {
+
+        // Given
+        Calculator underTest = new Calculator();
+
+        // When
+        int result = underTest.add(0);
+
+        // Then
+        assertEquals(0, result);
+    }
 }
